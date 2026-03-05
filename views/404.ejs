@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ExpressHub – Page Not Found</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+    <%- include('partials/navbar') %>
+
+        <section class="page-header" style="min-height: 60vh;">
+            <div class="container" style="text-align: center;">
+                <span class="page-badge">😕 Oops</span>
+                <h1 class="page-title" style="font-size: 5rem;">4<span class="gradient-text">0</span>4</h1>
+                <p class="page-subtitle">The page you're looking for doesn't exist or has been moved.</p>
+                <a href="/" class="btn btn-primary" style="margin-top: 1.5rem;">Back to Home</a>
+            </div>
+        </section>
+
+        <%- include('partials/footer') %>
+</body>
+
+</html>

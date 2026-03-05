@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Get in touch with ExpressHub. Send us a message and our team will respond promptly." />
+    <title>ExpressHub – Contact Us</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+    <%- include('partials/navbar') %>
+
+        <!-- Page Header -->
+        <header class="page-header" id="contact-header">
+            <div class="container">
+                <span class="page-badge">✉️ Get In Touch</span>
+                <h1 class="page-title">Contact <span class="gradient-text">Us</span></h1>
+                <p class="page-subtitle">
+                    Have a question or a project in mind? We'd love to hear from you.
+                    Fill out the form and our team will get back to you within 24 hours.
+                </p>
+            </div>
+        </header>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact-form-section">
+            <div class="container">
+                <div class="contact-grid">
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrap" id="contact-form-wrap">
+                        <% if (typeof success !=='undefined' && success) { %>
+                            <div class="success-message" id="form-success">
+                                <span class="success-icon">✅</span>
+                                <h3>Message Sent Successfully!</h3>
+                                <p>Thank you for reaching out. We'll get back to you soon.</p>
+                            </div>
+                            <% } %>
+
+                                <form class="contact-form" action="/contact" method="POST" id="contact-form">
+                                    <div class="form-group">
+                                        <label for="name">Full Name</label>
+                                        <input type="text" id="name" name="name" placeholder="Enter your name"
+                                            required />
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="email">Email Address</label>
+                                        <input type="email" id="email" name="email" placeholder="Enter your email"
+                                            required />
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="message">Your Message</label>
+                                        <textarea id="message" name="message" rows="6"
+                                            placeholder="Tell us about your project..." required></textarea>
+                                    </div>
+
+                                    <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                                        Send Message
+                                    </button>
+                                </form>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <aside class="contact-info" id="contact-info">
+                        <div class="info-card">
+                            <div class="info-icon">📍</div>
+                            <h3>Our Office</h3>
+                            <p>123 Innovation Street<br />algiers, algeria</p>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">📧</div>
+                            <h3>Email Us</h3>
+                            <p>hello@expresshub.com<br />support@expresshub.com</p>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">📞</div>
+                            <h3>Call Us</h3>
+                            <p>213 123-4567<br />Mon – Fri, 9:00 – 17:00</p>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">🕐</div>
+                            <h3>Working Hours</h3>
+                            <p>Monday – Friday<br />09:00 AM – 05:00 PM</p>
+                        </div>
+                    </aside>
+
+                </div>
+            </div>
+        </section>
+
+        <%- include('partials/footer') %>
+</body>
+
+</html>

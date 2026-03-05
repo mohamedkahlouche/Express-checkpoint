@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Our services including Web Development, UI/UX Design, Cloud Solutions, and Strategic Consulting." />
+    <title>ExpressHub – Our Services</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+    <%- include('partials/navbar') %>
+
+        <!-- Page Header -->
+        <header class="page-header" id="services-header">
+            <div class="container">
+                <span class="page-badge">💼 What We Do</span>
+                <h1 class="page-title">Our <span class="gradient-text">Services</span></h1>
+                <p class="page-subtitle">
+                    Comprehensive digital solutions tailored to accelerate your business growth
+                    and digital transformation.
+                </p>
+            </div>
+        </header>
+
+        <!-- Services Section -->
+        <section class="services-section" id="services-list">
+            <div class="container">
+                <div class="services-grid">
+
+                    <article class="service-card" id="service-web-dev">
+                        <div class="service-icon-wrap">
+                            <span class="service-icon">🌐</span>
+                        </div>
+                        <h2>Web Development</h2>
+                        <p>
+                            Full-stack web applications built with modern frameworks.
+                            From single-page apps to complex enterprise platforms, we deliver
+                            scalable and robust solutions.
+                        </p>
+                        <ul class="service-features">
+                            <li>React, Next.js &amp; Vue.js</li>
+                            <li>Node.js &amp; Express Backends</li>
+                            <li>RESTful &amp; GraphQL APIs</li>
+                            <li>Database Design &amp; Optimization</li>
+                        </ul>
+                    </article>
+
+                    <article class="service-card" id="service-uiux">
+                        <div class="service-icon-wrap">
+                            <span class="service-icon">🎨</span>
+                        </div>
+                        <h2>UI/UX Design</h2>
+                        <p>
+                            Human-centered design that delights users and drives engagement.
+                            We turn complex workflows into intuitive, visually stunning interfaces.
+                        </p>
+                        <ul class="service-features">
+                            <li>User Research &amp; Personas</li>
+                            <li>Wireframing &amp; Prototyping</li>
+                            <li>Visual &amp; Interaction Design</li>
+                            <li>Design Systems &amp; Style Guides</li>
+                        </ul>
+                    </article>
+
+                    <article class="service-card" id="service-cloud">
+                        <div class="service-icon-wrap">
+                            <span class="service-icon">☁️</span>
+                        </div>
+                        <h2>Cloud Solutions</h2>
+                        <p>
+                            Scale effortlessly with cloud-native architectures. We help you
+                            migrate, optimize, and manage your infrastructure on AWS, Azure,
+                            or GCP.
+                        </p>
+                        <ul class="service-features">
+                            <li>Cloud Migration &amp; Strategy</li>
+                            <li>Serverless Architecture</li>
+                            <li>CI/CD Pipeline Setup</li>
+                            <li>Monitoring &amp; Auto-Scaling</li>
+                        </ul>
+                    </article>
+
+                    <article class="service-card" id="service-consulting">
+                        <div class="service-icon-wrap">
+                            <span class="service-icon">📊</span>
+                        </div>
+                        <h2>Strategic Consulting</h2>
+                        <p>
+                            Data-driven insights and technology strategy to help you make
+                            informed decisions and stay ahead of the competition.
+                        </p>
+                        <ul class="service-features">
+                            <li>Digital Transformation</li>
+                            <li>Technology Audits</li>
+                            <li>Product Strategy &amp; Roadmap</li>
+                            <li>Agile &amp; DevOps Coaching</li>
+                        </ul>
+                    </article>
+
+                    <article class="service-card" id="service-mobile">
+                        <div class="service-icon-wrap">
+                            <span class="service-icon">📱</span>
+                        </div>
+                        <h2>Mobile Development</h2>
+                        <p>
+                            Native and cross-platform mobile experiences that your users will
+                            love. Built for performance, designed for delight.
+                        </p>
+                        <ul class="service-features">
+                            <li>React Native &amp; Flutter</li>
+                            <li>iOS &amp; Android Native</li>
+                            <li>App Store Optimization</li>
+                            <li>Push Notifications &amp; Analytics</li>
+                        </ul>
+                    </article>
+
+                    <article class="service-card" id="service-seo">
+                        <div class="service-icon-wrap">
+                            <span class="service-icon">🔍</span>
+                        </div>
+                        <h2>SEO &amp; Marketing</h2>
+                        <p>
+                            Boost your online visibility and drive organic traffic.
+                            Our data-led approach ensures measurable results and sustainable growth.
+                        </p>
+                        <ul class="service-features">
+                            <li>Technical SEO Audits</li>
+                            <li>Content Strategy</li>
+                            <li>Performance Marketing</li>
+                            <li>Analytics &amp; Reporting</li>
+                        </ul>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section" id="services-cta">
+            <div class="container">
+                <div class="cta-card">
+                    <h2>Ready to Start Your Project?</h2>
+                    <p>Let's discuss how we can help bring your ideas to life.</p>
+                    <a href="/contact" class="btn btn-primary" id="cta-contact-link">Contact Us Today</a>
+                </div>
+            </div>
+        </section>
+
+        <%- include('partials/footer') %>
+</body>
+
+</html>
